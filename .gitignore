@@ -1,0 +1,19 @@
+﻿# Dataset — large file, do not push to GitHub
+data/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+
+# Output plots (optional — hapus baris ini kalau mau push plotnya)
+output/
+
+# Environment
+.env
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
